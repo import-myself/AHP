@@ -1,5 +1,5 @@
 # Task configuration
-export ALFWORLD_DATA='/data/tanhaoran/AMP/data/alfworld'
+export ALFWORLD_DATA='AHP/data/alfworld'
 TASK_TYPE="sciworld" # alfworld, sciworld
 TEST_MODEL="Meta-Llama-3.1-8B-Instruct" 
 METAPLAN_TYPE="mc" # none, sft, rft, mpo
